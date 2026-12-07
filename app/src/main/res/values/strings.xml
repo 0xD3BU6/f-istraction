@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">f-istraction</string>
+    <string name="accessibility_service_label">f-istraction app blocker</string>
+    <string name="accessibility_service_description">Detects which app comes to the front so f-istraction can cover apps you chose to block during a focus session. It only reads the app\'s package name, never what is on screen. Nothing leaves your device.</string>
+</resources>

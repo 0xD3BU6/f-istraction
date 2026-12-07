@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+# Release signing secrets and build output (see build-release.sh)
+keystore.properties
+*.jks
+*.keystore
+dist/
